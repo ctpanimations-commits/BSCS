@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,7 +8,7 @@
     <title>Prank Video</title>
 
     <style>
-        * {
+         {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -41,18 +40,17 @@
         controls
     >
         <source src="prank.mp4" type="video/mp4">
-        Your browser does not support video playback.
+    
     </video>
 
     <script>
         const video = document.getElementById("prankVideo");
 
-        // Try to start video with sound
+      
         video.muted = false;
 
         video.play().catch(() => {
-            // Browser blocked autoplay with sound.
-            // Start after the user's next tap.
+            
             document.addEventListener("click", () => {
                 video.muted = false;
                 video.play();
@@ -62,4 +60,4 @@
 
 </body>
 </html>
-```
+
